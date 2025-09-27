@@ -1,0 +1,22 @@
+.container {
+    background-color: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 100px;
+}
+.logo{
+    font-size: 15px ;
+    font-weight: bold;
+    color: #27acba;
+}
+.create-btn{
+    text-decoration: none;
+    background-color: #27acba;
+    color: #000;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+}
