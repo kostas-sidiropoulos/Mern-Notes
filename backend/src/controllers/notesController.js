@@ -39,7 +39,7 @@ export async function updateNote (req,res){
     const updatedNote = await Note.findByIdAndUpdate(req.params.id, {title,content},{
         new: true,
     })
-    if(!updateNote)return res.status(404).json({message:"Note not found"})
+    if(!updatedNote)return res.status(404).json({message:"Note not found"})
     res.status(200).json({message:"Note updated successfully"})
    } catch (error) {
          console.log("Error in updateNote controller ",error) 
@@ -50,7 +50,7 @@ export async function updateNote (req,res){
 export async function deleteNote (req,res){
     try {
         const deletedNote = await Note.findByIdAndDelete(req.params.id)
-        if(!deleteNote) return res.status(404).json({message:"Note not found"});
+        if(!deletedNote) return res.status(404).json({message:"Note not found"});
         res.json({message:"Note deleted successfully!"})
     } catch (error) {
         console.log("Error in deletedNote controller ",error) 
